@@ -65,7 +65,7 @@
   },
   "repository": "https://github.com/@ensembleui/ensemble-react",
   "scripts": {
-    "build": "shx rm -rf dist && tsc -b",
+    "build": "node init && shx rm -rf dist && tsc -b",
     "lint": "eslint . --ext .ts",
     "postpack": "shx rm -f oclif.manifest.json",
     "posttest": "pnpm run lint",

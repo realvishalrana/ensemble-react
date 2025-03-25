@@ -38,9 +38,9 @@
     "util": "^0.12.5"
   },
   "scripts": {
-    "start": "craco start",
-    "build": "craco build",
-    "build:dev": "dotenv -e .env.development craco build",
+    "start": "node init && craco start",
+    "build": "node init && craco build",
+    "build:dev": "node init && dotenv -e .env.development craco build",
     "test": "craco test --watchAll=false",
     "eject": "react-scripts eject"
   },

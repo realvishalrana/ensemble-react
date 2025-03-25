@@ -31,9 +31,9 @@
     "util": "^0.12.5"
   },
   "scripts": {
-    "start": "craco start",
-    "dev": "craco start",
-    "build": "craco build",
+    "start": "node init && craco start",
+    "dev": "node init && craco start",
+    "build": "node init && craco build",
     "test": "craco test --watchAll=false",
     "eject": "react-scripts eject"
   },

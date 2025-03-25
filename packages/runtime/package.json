@@ -12,8 +12,8 @@
   },
   "repository": "https://github.com/EnsembleUI/ensemble-react",
   "scripts": {
-    "dev": "tsup src/index.tsx --format cjs --watch --dts --external react --sourcemap",
-    "build": "tsup src/index.tsx --format cjs --dts --external react",
+    "dev": "node init && tsup src/index.tsx --format cjs --watch --dts --external react --sourcemap",
+    "build": "node init && tsup src/index.tsx --format cjs --dts --external react",
     "test": "jest --runInBand",
     "lint": "eslint ."
   },
